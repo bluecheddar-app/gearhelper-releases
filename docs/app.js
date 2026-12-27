@@ -95,6 +95,6 @@
   lang = pickLang();
   fetch("content.json").then(function (r) { return r.json(); }).then(function (d) { data = d; render(); })
     .catch(function () {
-      document.getElementById("app").innerHTML = '<section class="hero wrap"><h1>Gear Helper</h1><p><a class="btn" href="https://github.com/blueche91/gearhelper-releases/releases/latest">Download</a></p></section>';
+      document.getElementById("app").innerHTML = '<section class="hero wrap"><h1>Gear Helper</h1><p><a class="btn" href="https://github.com/bluecheddar-app/gearhelper-releases/releases/latest">Download</a></p></section>';
     });
 })();

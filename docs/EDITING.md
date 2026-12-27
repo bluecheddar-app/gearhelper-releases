@@ -1,6 +1,6 @@
 # How to edit the site / Как править сайт
 
-Site: https://blueche91.github.io/gearhelper-releases/
+Site: https://bluecheddar-app.github.io/gearhelper-releases/
 It updates by itself about a minute after a push to `main`.
 
 ## English

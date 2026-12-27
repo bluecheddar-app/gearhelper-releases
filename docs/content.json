@@ -1,6 +1,6 @@
 {
-  "download": "https://github.com/blueche91/gearhelper-releases/releases/latest",
-  "issues": "https://github.com/blueche91/gearhelper-releases/issues",
+  "download": "https://github.com/bluecheddar-app/gearhelper-releases/releases/latest",
+  "issues": "https://github.com/bluecheddar-app/gearhelper-releases/issues",
   "screenshots": [
     { "file": "img/mouse.png", "en": "Razer mouse: DPI and polling rate", "ru": "Мышь Razer: DPI и частота опроса" },
     { "file": "img/headset.png", "en": "Logitech PRO X headset: equalizer and sidetone", "ru": "Гарнитура Logitech PRO X: эквалайзер и самопрослушивание" },
@@ -33,7 +33,7 @@
     "featuresNote": "Most features are tested on a small number of devices. Anything marked experimental may not work on your model.",
     "devicesTitle": "Supported devices",
     "devices": [
-      { "group": "Mice", "items": ["Razer mice", "Logitech mice"] },
+      { "group": "Mice", "items": ["Razer mice", "Logitech mice", "RAWM Leviathan V4 GT (experimental)"] },
       { "group": "Keyboards", "items": ["Logitech K380 and similar", "Keychron (USB and 2.4G receiver)"] },
       { "group": "Headsets and headphones", "items": ["Logitech PRO X and similar", "Bluetooth headphones, including AirPods and Beats (charge)"] },
       { "group": "Laptops", "items": ["ASUS (ROG and others with the ASUS firmware interface)", "HP (read only)"] }
@@ -90,7 +90,7 @@
     "featuresNote": "Большая часть проверена на небольшом числе устройств. То, что помечено как проба, может не работать на вашей модели.",
     "devicesTitle": "Поддерживаемые устройства",
     "devices": [
-      { "group": "Мыши", "items": ["Мыши Razer", "Мыши Logitech"] },
+      { "group": "Мыши", "items": ["Мыши Razer", "Мыши Logitech", "RAWM Leviathan V4 GT (проба)"] },
       { "group": "Клавиатуры", "items": ["Logitech K380 и похожие", "Keychron (USB и приемник 2.4G)"] },
       { "group": "Гарнитуры и наушники", "items": ["Logitech PRO X и похожие", "Bluetooth-наушники, в том числе AirPods и Beats (заряд)"] },
       { "group": "Ноутбуки", "items": ["ASUS (ROG и другие с интерфейсом прошивки ASUS)", "HP (только чтение)"] }

@@ -1,11 +1,11 @@
 # Gear Helper
-**Website / Сайт: https://blueche91.github.io/gearhelper-releases/**
+**Website / Сайт: https://bluecheddar.app/gear-helper/**
 
 A light Windows app for gaming mice, keyboards, headsets and laptops. A lighter alternative to Logitech G HUB, Razer Synapse, ASUS Armoury Crate and G-Helper.
 
 [Русская версия ниже](#gear-helper-по-русски)
 
-**[Download the latest version](https://github.com/blueche91/gearhelper-releases/releases/latest)**
+**[Download the latest version](https://github.com/bluecheddar-app/gearhelper-releases/releases/latest)**
 
 ![Razer mouse: DPI and polling rate](images/mouse.png)
 
@@ -26,6 +26,7 @@ Most features are tested on a small number of devices. Anything marked experimen
 ## Supported devices
 
 - Razer mice
+- RAWM Leviathan V4 GT mouse, cable or receiver: charge, DPI, polling rate (experimental)
 - Logitech mice, keyboards (K380 and similar) and headsets (PRO X and similar)
 - Keychron keyboards (USB and 2.4G receiver)
 - Bluetooth headphones, including AirPods and Beats (charge)
@@ -38,7 +39,7 @@ Other devices may show up with limited info, such as name and charge.
 
 ## Download and run
 
-1. Open the [latest release](https://github.com/blueche91/gearhelper-releases/releases/latest) and download `gearhelper.zip` (or just `gearhelper.exe`).
+1. Open the [latest release](https://github.com/bluecheddar-app/gearhelper-releases/releases/latest) and download `gearhelper.zip` (or just `gearhelper.exe`).
 2. Unzip it into a folder of your own, for example Documents. No install needed. Keep it out of Program Files, or the app cannot update itself.
 3. Close Razer Synapse and Logitech G HUB first, so they do not fight over the device.
 4. Run `gearhelper.exe`.
@@ -63,7 +64,7 @@ Settings live in `%APPDATA%\Gear Helper`, logs in `%LOCALAPPDATA%\Gear Helper\lo
 
 ## Feedback
 
-Found a bug or want your device supported? Open an [issue](https://github.com/blueche91/gearhelper-releases/issues). The "Send diagnostics" button in the app collects what is needed to add a device.
+Found a bug or want your device supported? Open an [issue](https://github.com/bluecheddar-app/gearhelper-releases/issues). The "Send diagnostics" button in the app collects what is needed to add a device.
 
 Third-party licenses: `THIRD-PARTY.txt` in the zip and "Licenses" in the app.
 
@@ -73,7 +74,7 @@ Third-party licenses: `THIRD-PARTY.txt` in the zip and "Licenses" in the app.
 
 Легкая программа для Windows: игровые мыши, клавиатуры, гарнитуры и ноутбуки. Легкая замена Logitech G HUB, Razer Synapse, ASUS Armoury Crate и G-Helper.
 
-**[Скачать последнюю версию](https://github.com/blueche91/gearhelper-releases/releases/latest)**
+**[Скачать последнюю версию](https://github.com/bluecheddar-app/gearhelper-releases/releases/latest)**
 
 ## Что умеет
 
@@ -92,6 +93,7 @@ Third-party licenses: `THIRD-PARTY.txt` in the zip and "Licenses" in the app.
 ## Поддерживаемые устройства
 
 - Мыши Razer
+- Мышь RAWM Leviathan V4 GT, кабель или приемник: заряд, DPI, частота опроса (проба)
 - Мыши, клавиатуры (K380 и похожие) и гарнитуры (PRO X и похожие) Logitech
 - Клавиатуры Keychron (USB и приемник 2.4G)
 - Bluetooth-наушники, в том числе AirPods и Beats (заряд)
@@ -102,7 +104,7 @@ Third-party licenses: `THIRD-PARTY.txt` in the zip and "Licenses" in the app.
 
 ## Скачать и запустить
 
-1. Откройте [последний выпуск](https://github.com/blueche91/gearhelper-releases/releases/latest) и скачайте `gearhelper.zip` (или только `gearhelper.exe`).
+1. Откройте [последний выпуск](https://github.com/bluecheddar-app/gearhelper-releases/releases/latest) и скачайте `gearhelper.zip` (или только `gearhelper.exe`).
 2. Распакуйте в свою папку, например Документы. Установка не нужна. Не кладите в Program Files: иначе программа не сможет обновиться.
 3. Сначала закройте Razer Synapse и Logitech G HUB, чтобы они не спорили за устройство.
 4. Запустите `gearhelper.exe`.
@@ -123,6 +125,6 @@ Third-party licenses: `THIRD-PARTY.txt` in the zip and "Licenses" in the app.
 
 ## Обратная связь
 
-Нашли ошибку или хотите поддержку своего устройства? Создайте [issue](https://github.com/blueche91/gearhelper-releases/issues). Кнопка отправки диагностики в программе собирает все, что нужно для добавления устройства.
+Нашли ошибку или хотите поддержку своего устройства? Создайте [issue](https://github.com/bluecheddar-app/gearhelper-releases/issues). Кнопка отправки диагностики в программе собирает все, что нужно для добавления устройства.
 
 Сторонние лицензии: `THIRD-PARTY.txt` в архиве и кнопка «Лицензии» в программе.
